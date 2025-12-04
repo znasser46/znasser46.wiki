@@ -65,7 +65,7 @@ validation Tools:
 
 # Architecture = how it all fits together, including your dev processes (the management aspect)
 
-![Architecture Flow]()
+![Architecture Flow](https://znasser46.github.io/znasser46/images/architectureFlow.png)
 
 
 Agile processes?  User story, issue cards 
